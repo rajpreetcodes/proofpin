@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 314" width="960" height="314" role="img" aria-labelledby="title desc">
+  <title id="title">Output from the same 14 passing Rowkeep tests</title>
+  <desc id="desc">Median stdout and stderr on Windows in bytes. Cargo printed 1,509, quiet Cargo 353 and Proofpin 228. Proofpin emitted 84.9% fewer bytes than ordinary Cargo.</desc>
+  <rect width="960" height="314" fill="#faf3e3"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#101010">
+    <circle cx="48" cy="46" r="13" fill="#001bad"/>
+    <rect x="70" y="33" width="26" height="26" fill="#ffc400"/>
+    <path d="M105 59l15-26 15 26z" fill="#e51900"/>
+    <text x="154" y="54" font-size="24" font-weight="700">Rowkeep / 14 tests passed</text>
+    <text x="923" y="53" font-size="19" font-weight="700" text-anchor="end">MEDIAN OUTPUT IN BYTES</text>
+    <path d="M36 84H924M636 84V286" stroke="#101010" stroke-width="2"/>
+    <g font-size="23" font-weight="700">
+      <text x="36" y="139">Cargo</text>
+      <text x="36" y="201">Cargo quiet</text>
+      <text x="36" y="263" fill="#001bad">Proofpin</text>
+      <g transform="translate(194 0) scale(0.212 1)">
+        <rect y="114" width="1509" height="34"/>
+        <rect y="176" width="353" height="34" fill="#ffc400"/>
+        <rect y="238" width="228" height="34" fill="#001bad"/>
+      </g>
+      <g text-anchor="end">
+        <text x="603" y="139">1,509</text>
+        <text x="603" y="201">353</text>
+        <text x="603" y="263" fill="#001bad">228</text>
+      </g>
+    </g>
+    <g text-anchor="middle" font-weight="700">
+      <text x="782" y="178" font-size="78" letter-spacing="-4" fill="#001bad">84.9%</text>
+      <text x="782" y="218" font-size="27">less output</text>
+      <text x="782" y="250" font-size="21">vs. ordinary Cargo</text>
+    </g>
+  </g>
+</svg>

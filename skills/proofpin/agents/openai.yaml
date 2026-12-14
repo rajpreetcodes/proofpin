@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proofpin"
+  short_description: "Catch empty Cargo tests and check previous runs"
+  default_prompt: "Use $proofpin to check the most recent Cargo test run and report its scope."

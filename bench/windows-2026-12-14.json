@@ -1,0 +1,283 @@
+{
+  "binary_sha256": "b582184e748ecaa111c7010747cc3e3feef64c5251afa3e88b9c351d32ef5b65",
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+  "runs": 3,
+  "cases": [
+    {
+      "package": "archive-lab",
+      "passed": 0,
+      "medians": {
+        "cargo": {
+          "bytes": 308,
+          "ns": 147708000
+        },
+        "quiet": {
+          "bytes": 113,
+          "ns": 146941000
+        },
+        "proofpin": {
+          "bytes": 225,
+          "ns": 164173600
+        },
+        "status": {
+          "bytes": 264,
+          "ns": 11992600
+        }
+      },
+      "samples": {
+        "cargo": [
+          {
+            "exit": 0,
+            "bytes": 308,
+            "ns": 147708000
+          },
+          {
+            "exit": 0,
+            "bytes": 308,
+            "ns": 144002800
+          },
+          {
+            "exit": 0,
+            "bytes": 308,
+            "ns": 172890800
+          }
+        ],
+        "quiet": [
+          {
+            "exit": 0,
+            "bytes": 113,
+            "ns": 146941000
+          },
+          {
+            "exit": 0,
+            "bytes": 113,
+            "ns": 146694400
+          },
+          {
+            "exit": 0,
+            "bytes": 113,
+            "ns": 182681500
+          }
+        ],
+        "proofpin": [
+          {
+            "exit": 3,
+            "bytes": 225,
+            "ns": 164173600
+          },
+          {
+            "exit": 3,
+            "bytes": 225,
+            "ns": 161799100
+          },
+          {
+            "exit": 3,
+            "bytes": 225,
+            "ns": 179023600
+          }
+        ],
+        "status": [
+          {
+            "exit": 4,
+            "bytes": 264,
+            "ns": 11992600
+          },
+          {
+            "exit": 4,
+            "bytes": 264,
+            "ns": 11920200
+          },
+          {
+            "exit": 4,
+            "bytes": 264,
+            "ns": 13786000
+          }
+        ]
+      }
+    },
+    {
+      "package": "rowkeep",
+      "passed": 14,
+      "medians": {
+        "cargo": {
+          "bytes": 1509,
+          "ns": 1478187100
+        },
+        "quiet": {
+          "bytes": 353,
+          "ns": 1467125800
+        },
+        "proofpin": {
+          "bytes": 228,
+          "ns": 1554035700
+        },
+        "status": {
+          "bytes": 266,
+          "ns": 11294300
+        }
+      },
+      "samples": {
+        "cargo": [
+          {
+            "exit": 0,
+            "bytes": 1509,
+            "ns": 1447349600
+          },
+          {
+            "exit": 0,
+            "bytes": 1509,
+            "ns": 1498695600
+          },
+          {
+            "exit": 0,
+            "bytes": 1509,
+            "ns": 1478187100
+          }
+        ],
+        "quiet": [
+          {
+            "exit": 0,
+            "bytes": 353,
+            "ns": 1467125800
+          },
+          {
+            "exit": 0,
+            "bytes": 353,
+            "ns": 1505278600
+          },
+          {
+            "exit": 0,
+            "bytes": 353,
+            "ns": 1461980800
+          }
+        ],
+        "proofpin": [
+          {
+            "exit": 0,
+            "bytes": 228,
+            "ns": 1473757700
+          },
+          {
+            "exit": 0,
+            "bytes": 228,
+            "ns": 1570276200
+          },
+          {
+            "exit": 0,
+            "bytes": 228,
+            "ns": 1554035700
+          }
+        ],
+        "status": [
+          {
+            "exit": 0,
+            "bytes": 266,
+            "ns": 11110600
+          },
+          {
+            "exit": 0,
+            "bytes": 266,
+            "ns": 12324100
+          },
+          {
+            "exit": 0,
+            "bytes": 266,
+            "ns": 11294300
+          }
+        ]
+      }
+    },
+    {
+      "package": "proofpin",
+      "passed": 4,
+      "medians": {
+        "cargo": {
+          "bytes": 733,
+          "ns": 1892480200
+        },
+        "quiet": {
+          "bytes": 229,
+          "ns": 1873921700
+        },
+        "proofpin": {
+          "bytes": 226,
+          "ns": 2041057200
+        },
+        "status": {
+          "bytes": 265,
+          "ns": 9812400
+        }
+      },
+      "samples": {
+        "cargo": [
+          {
+            "exit": 0,
+            "bytes": 733,
+            "ns": 1892480200
+          },
+          {
+            "exit": 0,
+            "bytes": 733,
+            "ns": 1895942000
+          },
+          {
+            "exit": 0,
+            "bytes": 733,
+            "ns": 1875675200
+          }
+        ],
+        "quiet": [
+          {
+            "exit": 0,
+            "bytes": 229,
+            "ns": 1873871800
+          },
+          {
+            "exit": 0,
+            "bytes": 229,
+            "ns": 1873921700
+          },
+          {
+            "exit": 0,
+            "bytes": 229,
+            "ns": 1972130500
+          }
+        ],
+        "proofpin": [
+          {
+            "exit": 0,
+            "bytes": 226,
+            "ns": 1939040300
+          },
+          {
+            "exit": 0,
+            "bytes": 226,
+            "ns": 2041057200
+          },
+          {
+            "exit": 0,
+            "bytes": 226,
+            "ns": 2090584000
+          }
+        ],
+        "status": [
+          {
+            "exit": 0,
+            "bytes": 265,
+            "ns": 9812400
+          },
+          {
+            "exit": 0,
+            "bytes": 265,
+            "ns": 10234500
+          },
+          {
+            "exit": 0,
+            "bytes": 265,
+            "ns": 9751100
+          }
+        ]
+      }
+    }
+  ]
+}

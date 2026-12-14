@@ -1,0 +1,12 @@
+[package]
+name = "proofpin"
+version = "0.1.0"
+edition = "2024"
+description = "Compact, scope-aware Cargo test reports for coding agents"
+repository = "https://github.com/rajpreetcodes/proofpin"
+
+[dependencies]
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sha2 = "0.11.3"
+tempfile = "3.27.0"
